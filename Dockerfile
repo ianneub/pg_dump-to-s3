@@ -1,4 +1,4 @@
-FROM postgres:18.6
+FROM postgres:18.7
 
 RUN apt-get update && apt-get install --no-install-recommends -y awscli && \
   apt-get clean && \
